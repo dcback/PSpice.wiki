@@ -1,4 +1,5 @@
-# Spice란                              [Reference site](https://www.rohm.co.kr/electronics-basics)
+# Spice란                             
+## [Reference site](https://www.rohm.co.kr/electronics-basics)
 SPICE는 전자 회로의 아날로그 동작을 시뮬레이션하는 소프트웨어입니다. 
 "Simulation Program with Integrated Circuit Emphasis"의 앞 글자를 따서 "SPICE(스파이스)"라고 합니다.
 1973년에 캘리포니아 버클리 대학에서 개발되었으며, 하기 표와 같은 개발 과정을 거쳐 현재에 이르렀습니다.
