@@ -1,5 +1,4 @@
-# Spice란                             
-### [Reference site]                                                      [Ref](https://www.rohm.co.kr/electronics-basics)
+# Spice란                                                                
 SPICE는 전자 회로의 아날로그 동작을 시뮬레이션하는 소프트웨어입니다. "Simulation Program with Integrated Circuit Emphasis"의 앞 글자를 따서 "SPICE(스파이스)"라고 합니다.
 1973년에 캘리포니아 버클리 대학에서 개발되었으며, 하기 표와 같은 개발 과정을 거쳐 현재에 이르렀습니다. 최초로 발표된 SPICE는 포트란(FORTRAN)으로 기술되어 있었습니다.
 현재 널리 사용되고 있는 상용 SPICE 시뮬레이터는 SPICE2G.6을 바탕으로 하고, C언어로 기술되어 있습니다.
@@ -40,4 +39,11 @@ SPICE가 등장하기 전에는 모두 손으로 계산하여 IC를 설계하였
 
 * 전자 회로 설계용(PSpice 모델)
 * PCB 기판 설계 · 검증(IBIS 모델)
+
+회로 시뮬레이션은 하기 그림과 같이 "회로 작성" ⇒ "회로 해석" ⇒ "해석 결과 출력" 의 과정을 거칩니다.
+GUI（Graphical User Interface）의 진보에 따라 패키지화된 소프트웨어로서 공급되고 있습니다.
+
+디바이스 모델은 이론적 또는 실험적인 고찰을 바탕으로 개발된 해석식으로 모델 해석식이며, 이 해석식을 구성하는 변수 및 정수가 모델 파라미터입니다. 즉, 모델 파라미터로 실재의 소자 특성을 시뮬레이터 상에서 재현하는 것입니다.
+
 ***
+[Ref](https://www.rohm.co.kr/electronics-basics)  
