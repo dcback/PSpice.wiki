@@ -47,4 +47,4 @@ GUI（Graphical User Interface）의 진보에 따라 패키지화된 소프트�
 
 ***
 
-[Ref : https://www.rohm.co.kr/electronics-basic](https://www.rohm.co.kr/electronics-basic)
+[Ref : https://www.rohm.co.kr/electronics-basics](https://www.rohm.co.kr/electronics-basics)
